@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIAKAD - SMA Nusantara</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.php"></script>
+  <script>
+    if (!window.DATA) {
+      document.getElementById('root').innerHTML =
+        '<div class="auth"><div class="box"><h1>Data Belum Termuat</h1><p class="mu">Pastikan server Apache &amp; MySQL di XAMPP aktif, database <code>siakad</code> sudah di-import dari <code>siakad.sql</code>, dan buka lewat <code>http://localhost/bigproject/</code>.</p></div></div>';
+    }
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
