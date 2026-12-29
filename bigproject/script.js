@@ -173,7 +173,7 @@ const P = {
 const AUTH = {
   /* HALAMAN LOGIN: form nama pengguna + kata sandi, tautan ke lupa kata sandi. */
   login: () =>
-    `<div class="auth"><form class="box" data-f="login"><h1>SIAKAD</h1><p class="mu" style="margin:0 0 1.2rem">SMA Nusantara. Masuk untuk melanjutkan.</p>${msg ? `<div class="msg er">${msg}</div>` : ""}<label>Nama pengguna<input name="u" autocomplete="username" required></label><label>Kata sandi<input type="password" name="p" autocomplete="current-password" required></label><button class="btn">Masuk</button><p style="text-align:center;margin:1rem 0 0"><a href="#lupa" style="color:var(--primary);font-weight:700">Lupa kata sandi?</a></p><p class="mu" style="text-align:center;font-size:.82rem;margin:.8rem 0 0">Contoh akun: admin / admin123</p></form></div>`,
+    `<div class="auth"><form class="box" data-f="login"><h1>SIKADU</h1><p class="mu" style="margin:0 0 1.2rem">SMA Nusantara. Masuk untuk melanjutkan.</p>${msg ? `<div class="msg er">${msg}</div>` : ""}<label>Nama pengguna<input name="u" autocomplete="username" required></label><label>Kata sandi<input type="password" name="p" autocomplete="current-password" required></label><button class="btn">Masuk</button><p style="text-align:center;margin:1rem 0 0"><a href="#lupa" style="color:var(--primary);font-weight:700">Lupa kata sandi?</a></p><p class="mu" style="text-align:center;font-size:.82rem;margin:.8rem 0 0">Contoh akun: admin / admin123</p></form></div>`,
   /* HALAMAN LUPA KATA SANDI: input email, lalu tampil pesan bahwa tautan reset dikirim (simulasi). */
   lupa: () =>
     `<div class="auth"><form class="box" data-f="lupa"><h1>Lupa kata sandi</h1><p class="mu" style="margin:0 0 1.2rem">Masukkan email terdaftar. Kami kirim tautan untuk membuat kata sandi baru.</p>${msg ? `<div class="msg ok">${msg}</div>` : ""}<label>Email<input type="email" name="e" placeholder="nama@sekolah.sch.id" required></label><button class="btn">Kirim tautan reset</button><p style="text-align:center;margin:1rem 0 0"><a href="#login" style="color:var(--primary);font-weight:700">Kembali ke halaman masuk</a></p></form></div>`,
@@ -190,7 +190,7 @@ function render() {
   }
   const p = P[r] ? r : "dashboard";
   $("#root").innerHTML =
-    `<div class="app"><nav class="sb"><div class="brand">SIAKAD<small>SMA Nusantara</small></div>${NAV.map(([k, t]) => `<a href="#${k}" class="${k == p ? "on" : ""}">${t}</a>`).join("")}<button class="out" data-a="logout">Keluar</button></nav><main><div class="top"><button class="btn" data-a="menu">Menu</button><b>SIAKAD</b></div>${P[p]()}</main></div>`;
+    `<div class="app"><nav class="sb"><div class="brand">SIKADU<small>SMA Nusantara</small></div>${NAV.map(([k, t]) => `<a href="#${k}" class="${k == p ? "on" : ""}">${t}</a>`).join("")}<button class="out" data-a="logout">Keluar</button></nav><main><div class="top"><button class="btn" data-a="menu">Menu</button><b>SIAKAD</b></div>${P[p]()}</main></div>`;
   document.body.classList.remove("menu");
   window.scrollTo(0, 0);
 }
